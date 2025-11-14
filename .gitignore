@@ -1,0 +1,16 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+.idea/
+
+*.sln
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.DS_Store
+
+*.log
+*.tmp
